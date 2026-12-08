@@ -8112,7 +8112,13 @@
       }
     },
     "revisionCount": 1,
-    "result": null,
+    "result": {
+      "home": 2,
+      "away": 1,
+      "outcome": "1",
+      "completedAt": "2026-12-08T04:29:26.678Z",
+      "source": "ESPN verified final • event 401896715"
+    },
     "source": "ESPN (unofficial)"
   },
   {
@@ -8233,7 +8239,13 @@
       }
     },
     "revisionCount": 8,
-    "result": null,
+    "result": {
+      "home": 2,
+      "away": 1,
+      "outcome": "1",
+      "completedAt": "2026-12-08T04:29:26.678Z",
+      "source": "ESPN verified final • event 401875011"
+    },
     "source": "ESPN (unofficial)"
   },
   {
@@ -8354,7 +8366,13 @@
       }
     },
     "revisionCount": 9,
-    "result": null,
+    "result": {
+      "home": 3,
+      "away": 1,
+      "outcome": "1",
+      "completedAt": "2026-12-08T04:29:26.678Z",
+      "source": "ESPN verified final • event 401875107"
+    },
     "source": "ESPN (unofficial)"
   },
   {
@@ -8475,7 +8493,13 @@
       }
     },
     "revisionCount": 1,
-    "result": null,
+    "result": {
+      "home": 6,
+      "away": 1,
+      "outcome": "1",
+      "completedAt": "2026-12-08T04:29:26.678Z",
+      "source": "ESPN verified final • event 401882778"
+    },
     "source": "ESPN (unofficial)"
   },
   {
@@ -15143,57 +15167,57 @@
     "kickoff": "2026-12-11T19:30:00.000Z",
     "firstRecordedAt": "2026-12-04T04:34:23.531Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.5320576011449933,
-        "2": 0.1749347715911828,
-        "X": 0.2930076272638239
+        "1": 0.5319536143135875,
+        "2": 0.1751290699614416,
+        "X": 0.29291731572497093
       },
       "publishedProbabilities": {
-        "1": 0.5244621283985696,
-        "2": 0.17999331652905357,
-        "X": 0.29554455507237665
+        "1": 0.5243603934697432,
+        "2": 0.18018442753528602,
+        "X": 0.2954551789949707
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.3441717626620467,
-        "btts": 0.3806887280959128,
+        "over25": 0.3446194180785412,
+        "btts": 0.3811562168197148,
         "predictedScore": "1-0",
         "topScores": [
           {
             "score": "1-0",
-            "probability": 0.16621932156186267
+            "probability": 0.1660075952007012
           },
           {
             "score": "0-0",
-            "probability": 0.13365381548513772
+            "probability": 0.13344888357581286
           },
           {
             "score": "1-1",
-            "probability": 0.12772691415164258
+            "probability": 0.12776405792525908
           },
           {
             "score": "2-0",
-            "probability": 0.12161633802065104
+            "probability": 0.12152602352807396
           },
           {
             "score": "2-1",
-            "probability": 0.08315872029816128
+            "probability": 0.0832209028637534
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.3932823995636832,
-        "away": 0.6837791833860392
+        "home": 1.3939188768770563,
+        "away": 0.684799028617343
       }
     },
     "firstForecast": {
@@ -15250,7 +15274,7 @@
         "away": 0.7740314707424645
       }
     },
-    "revisionCount": 7,
+    "revisionCount": 8,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -15264,57 +15288,57 @@
     "kickoff": "2026-12-11T19:45:00.000Z",
     "firstRecordedAt": "2026-12-04T04:34:23.531Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.22015548036092158,
-        "2": 0.5215259882535698,
-        "X": 0.2583185313855086
+        "1": 0.2121705011920042,
+        "2": 0.5340701624788201,
+        "X": 0.2537593363291757
       },
       "publishedProbabilities": {
-        "1": 0.2243377545909412,
-        "2": 0.5140537883670179,
-        "X": 0.26160845704204094
+        "1": 0.21659306687964963,
+        "2": 0.5261396820158518,
+        "X": 0.25726725110449844
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.5049727511724579,
-        "btts": 0.526641695854994,
+        "over25": 0.5139715288473199,
+        "btts": 0.5294343279297624,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.12324379674382092
+            "probability": 0.121026088096309
           },
           {
             "score": "0-1",
-            "probability": 0.10548050517485966
+            "probability": 0.10439754705856626
           },
           {
             "score": "1-2",
-            "probability": 0.09674362766976656
+            "probability": 0.0975035806476876
           },
           {
             "score": "0-2",
-            "probability": 0.09536788332443322
+            "probability": 0.09681968280290404
           },
           {
             "score": "0-0",
-            "probability": 0.07565385292143911
+            "probability": 0.07306287631850508
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.0144256567030348,
-        "away": 1.6798522009480399
+        "home": 1.0070636240998205,
+        "away": 1.7240717755002362
       }
     },
     "firstForecast": {
@@ -15371,7 +15395,7 @@
         "away": 1.8356719489013686
       }
     },
-    "revisionCount": 7,
+    "revisionCount": 8,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -15385,57 +15409,57 @@
     "kickoff": "2026-12-11T19:45:00.000Z",
     "firstRecordedAt": "2026-12-04T04:34:23.531Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.14043168940144882,
-        "2": 0.6719919455388376,
-        "X": 0.18757636505971367
+        "1": 0.16919683194026486,
+        "2": 0.6237386604491748,
+        "X": 0.20706450761056044
       },
       "publishedProbabilities": {
-        "1": 0.14650299655921356,
-        "2": 0.6599828359073199,
-        "X": 0.1935141675334665
+        "1": 0.17482700415809171,
+        "2": 0.6128777591260889,
+        "X": 0.21229523671581937
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6733457194945573,
-        "btts": 0.5963372217739428,
+        "over25": 0.6441844511380853,
+        "btts": 0.5990223061640961,
         "predictedScore": "1-2",
         "topScores": [
           {
             "score": "1-2",
-            "probability": 0.09562780717651782
-          },
-          {
-            "score": "0-2",
-            "probability": 0.09153136795394357
+            "probability": 0.09800680119828092
           },
           {
             "score": "1-1",
-            "probability": 0.08442188546557734
+            "probability": 0.09424318542477428
+          },
+          {
+            "score": "0-2",
+            "probability": 0.08970192444500087
+          },
+          {
+            "score": "0-1",
+            "probability": 0.07444879071044722
           },
           {
             "score": "1-3",
-            "probability": 0.07726910209601383
-          },
-          {
-            "score": "0-3",
-            "probability": 0.0739591006449199
+            "probability": 0.0727034451737731
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.0447544848738137,
-        "away": 2.424057532346759
+        "home": 1.0925830388217816,
+        "away": 2.2254612216151495
       }
     },
     "firstForecast": {
@@ -15492,7 +15516,7 @@
         "away": 2.0027814760042286
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -15748,57 +15772,57 @@
     "kickoff": "2026-12-12T14:00:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.44249223669770144,
-        "2": 0.20159591742711688,
-        "X": 0.3559118458751817
+        "1": 0.38500110231758117,
+        "2": 0.25661608585558476,
+        "X": 0.35838281182683407
       },
       "publishedProbabilities": {
-        "1": 0.43845660372904316,
-        "2": 0.2059045509460216,
-        "X": 0.35563884532493506
+        "1": 0.3830718327728143,
+        "2": 0.2593549198167574,
+        "X": 0.35757324741042845
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.2206958546291188,
-        "btts": 0.2951906005494581,
+        "over25": 0.23587785715498652,
+        "btts": 0.32477616913287277,
         "predictedScore": "0-0",
         "topScores": [
           {
             "score": "0-0",
-            "probability": 0.20720618561287543
+            "probability": 0.19655499484442907
           },
           {
             "score": "1-0",
-            "probability": 0.19451845724523414
+            "probability": 0.1693862322724401
           },
           {
             "score": "1-1",
-            "probability": 0.1291093645487984
+            "probability": 0.13791470629737845
           },
           {
             "score": "0-1",
-            "probability": 0.10971661989309467
+            "probability": 0.12646136081301743
           },
           {
             "score": "2-0",
-            "probability": 0.10362945768471031
+            "probability": 0.08486436806012129
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.0211566229112412,
-        "away": 0.5945017033128513
+        "home": 0.9513479215142472,
+        "away": 0.7224549941894445
       }
     },
     "firstForecast": {
@@ -15855,7 +15879,7 @@
         "away": 0.6498181240565571
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -15869,57 +15893,57 @@
     "kickoff": "2026-12-12T14:30:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.47373111484755204,
-        "2": 0.27795832913664864,
-        "X": 0.24831055601579927
+        "1": 0.4742584263302235,
+        "2": 0.27748143117076973,
+        "X": 0.24826014249900674
       },
       "publishedProbabilities": {
-        "1": 0.46809782370936437,
-        "2": 0.28035716833300695,
-        "X": 0.2515450079576286
+        "1": 0.46860375331331017,
+        "2": 0.2798976633722678,
+        "X": 0.251498583314422
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.592407785391856,
-        "btts": 0.6119605605888605,
+        "over25": 0.5923171864016944,
+        "btts": 0.6117722501991759,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.11446593216076344
+            "probability": 0.11445541522984107
           },
           {
             "score": "2-1",
-            "probability": 0.0942413511120518
+            "probability": 0.0942840609270379
           },
           {
             "score": "1-0",
-            "probability": 0.07426348301092506
+            "probability": 0.07434262217301056
           },
           {
             "score": "2-0",
-            "probability": 0.0720189743554805
+            "probability": 0.07212738251096067
           },
           {
             "score": "1-2",
-            "probability": 0.0699933931266402
+            "probability": 0.06991344132003197
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.7618909624266474,
-        "away": 1.3085628052252347
+        "home": 1.76285141230483,
+        "away": 1.3071881668894643
       }
     },
     "firstForecast": {
@@ -15976,7 +16000,7 @@
         "away": 1.4281757957102006
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -15990,57 +16014,57 @@
     "kickoff": "2026-12-12T14:30:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.7682798114776567,
-        "2": 0.07762478121426594,
-        "X": 0.15409540730807741
+        "1": 0.7747971349414842,
+        "2": 0.07401408851089455,
+        "X": 0.1511887765476213
       },
       "publishedProbabilities": {
-        "1": 0.7554233158463712,
-        "2": 0.08337821226000726,
-        "X": 0.1611984718936217
+        "1": 0.7619617831774479,
+        "2": 0.07968558597585496,
+        "X": 0.15835263084669712
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.644732811483945,
-        "btts": 0.4843575575438751,
+        "over25": 0.6443075432310568,
+        "btts": 0.4764293103468779,
         "predictedScore": "2-0",
         "topScores": [
           {
             "score": "2-0",
-            "probability": 0.1211635552298608
+            "probability": 0.12299537618799437
           },
           {
             "score": "3-0",
-            "probability": 0.10460523407352995
+            "probability": 0.1068722997975442
           },
           {
             "score": "1-0",
-            "probability": 0.08877585013794397
+            "probability": 0.08966446945737072
           },
           {
             "score": "2-1",
-            "probability": 0.08854374437222101
+            "probability": 0.08756316066945387
           },
           {
             "score": "3-1",
-            "probability": 0.0764432761009007
+            "probability": 0.07608478178873078
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.590017283870933,
-        "away": 0.7307786916968855
+        "home": 2.606739450941475,
+        "away": 0.7119223777617174
       }
     },
     "firstForecast": {
@@ -16097,7 +16121,7 @@
         "away": 0.638726058772597
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -16111,57 +16135,57 @@
     "kickoff": "2026-12-12T14:30:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.2854024284123762,
-        "2": 0.4825109280434295,
-        "X": 0.2320866435441943
+        "1": 0.2859002635027116,
+        "2": 0.48191872589978074,
+        "X": 0.23218101059750773
       },
       "publishedProbabilities": {
-        "1": 0.2876496670615347,
-        "2": 0.4765639083129521,
-        "X": 0.23578642462551336
+        "1": 0.2881285453255562,
+        "2": 0.4759957338663436,
+        "X": 0.23587572080810013
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6661908863422284,
-        "btts": 0.6687186879067759,
+        "over25": 0.666090053928882,
+        "btts": 0.668759518749524,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.0998902791597435
+            "probability": 0.09993437608967287
           },
           {
             "score": "1-2",
-            "probability": 0.09127902798541837
+            "probability": 0.09124315923515788
           },
           {
             "score": "2-1",
-            "probability": 0.06886949576454139
+            "probability": 0.06895133996359044
           },
           {
             "score": "2-2",
-            "probability": 0.06733772827546898
+            "probability": 0.06736152284734499
           },
           {
             "score": "0-2",
-            "probability": 0.06186621648326435
+            "probability": 0.061795768231659824
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.4754260592307369,
-        "away": 1.9555168083614443
+        "home": 1.4765276303889572,
+        "away": 1.9538858239133583
       }
     },
     "firstForecast": {
@@ -16218,7 +16242,7 @@
         "away": 2.0892999732854456
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -16232,57 +16256,57 @@
     "kickoff": "2026-12-12T14:30:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.677612705511813,
-        "2": 0.13447260966644525,
-        "X": 0.18791468482174187
+        "1": 0.6756780805215826,
+        "2": 0.1358432834980498,
+        "X": 0.1884786359803676
       },
       "publishedProbabilities": {
-        "1": 0.665515608998928,
-        "2": 0.14056876898259188,
-        "X": 0.1939156220184801
+        "1": 0.6636157717490069,
+        "2": 0.1419304777649982,
+        "X": 0.19445375048599484
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6586560185093716,
-        "btts": 0.5788912310154747,
-        "predictedScore": "2-0",
+        "over25": 0.6592651816699914,
+        "btts": 0.5807979712196812,
+        "predictedScore": "2-1",
         "topScores": [
           {
-            "score": "2-0",
-            "probability": 0.09654567975047905
+            "score": "2-1",
+            "probability": 0.09623619414615082
           },
           {
-            "score": "2-1",
-            "probability": 0.09618760402781248
+            "score": "2-0",
+            "probability": 0.0959974841986695
           },
           {
             "score": "1-1",
-            "probability": 0.08593171948060306
-          },
-          {
-            "score": "3-0",
-            "probability": 0.07708874369483908
+            "probability": 0.08608460332855486
           },
           {
             "score": "3-1",
-            "probability": 0.07680283128861512
+            "probability": 0.07674390878296981
+          },
+          {
+            "score": "3-0",
+            "probability": 0.07655354865289991
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.3954073520661052,
-        "away": 0.9962911264015955
+        "home": 2.3923610902491,
+        "away": 1.0024866271181367
       }
     },
     "firstForecast": {
@@ -16339,7 +16363,7 @@
         "away": 0.8489046735818492
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -16353,57 +16377,57 @@
     "kickoff": "2026-12-12T15:00:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.4278562708576138,
-        "2": 0.2695149373967593,
-        "X": 0.30262879174562685
+        "1": 0.43720683526172993,
+        "2": 0.2576887057457775,
+        "X": 0.3051044589924926
       },
       "publishedProbabilities": {
-        "1": 0.42407662229902005,
-        "2": 0.27193658307332425,
-        "X": 0.3039867946276558
+        "1": 0.43306359695393576,
+        "2": 0.26050243641107435,
+        "X": 0.30643396663499
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.3850057331266116,
-        "btts": 0.4523084693087805,
+        "over25": 0.371674514425181,
+        "btts": 0.4387900672496405,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.14014932566695953
+            "probability": 0.13985258088157063
           },
           {
             "score": "1-0",
-            "probability": 0.1279071236523807
+            "probability": 0.13434060598496733
           },
           {
             "score": "0-0",
-            "probability": 0.1168231759455647
+            "probability": 0.12229354869732344
           },
           {
             "score": "0-1",
-            "probability": 0.09369900764915637
+            "probability": 0.09391270044775343
           },
           {
             "score": "2-0",
-            "probability": 0.08726881858317864
+            "probability": 0.09098704763671565
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.2732931263689489,
-        "away": 0.9555348630729138
+        "home": 1.268201950455887,
+        "away": 0.9108892057595449
       }
     },
     "firstForecast": {
@@ -16460,7 +16484,7 @@
         "away": 0.8618529214010355
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -16474,57 +16498,57 @@
     "kickoff": "2026-12-12T15:00:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.33942901637701045,
-        "2": 0.40017062792423486,
-        "X": 0.26040035569875464
+        "1": 0.34230481366420484,
+        "2": 0.39887390796808675,
+        "X": 0.25882127836770846
       },
       "publishedProbabilities": {
-        "1": 0.3393805829726595,
-        "2": 0.39758205064715296,
-        "X": 0.2630373663801875
+        "1": 0.3421475400879981,
+        "2": 0.396346645527065,
+        "X": 0.26150581438493703
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.5664682076283494,
-        "btts": 0.6023880275684151,
+        "over25": 0.5737138581461532,
+        "btts": 0.6080669107478107,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.12141544168478478
+            "probability": 0.12018921340646076
           },
           {
             "score": "1-2",
-            "probability": 0.08769844955538736
+            "probability": 0.08746425199514485
           },
           {
             "score": "2-1",
-            "probability": 0.07991092703160213
+            "probability": 0.08025095035977861
           },
           {
             "score": "0-1",
-            "probability": 0.07262151017344447
+            "probability": 0.07074814153043645
           },
           {
             "score": "1-0",
-            "probability": 0.06546746746323608
+            "probability": 0.06426498126692098
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.4084648663684651,
-        "away": 1.5457233399995736
+        "home": 1.4288889069365898,
+        "away": 1.5573236063757159
       }
     },
     "firstForecast": {
@@ -16581,7 +16605,7 @@
         "away": 1.6530597109713623
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -16595,57 +16619,57 @@
     "kickoff": "2026-12-12T15:00:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.18435667776586767,
-        "2": 0.5611040216798302,
-        "X": 0.25453930055430224
+        "1": 0.2270906513916745,
+        "2": 0.5152742784251179,
+        "X": 0.25763507018320764
       },
       "publishedProbabilities": {
-        "1": 0.18941691180664721,
-        "2": 0.552289594385603,
-        "X": 0.25829349380774996
+        "1": 0.23108216456695177,
+        "2": 0.5080267905056581,
+        "X": 0.26089104492739007
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.47775794638686603,
-        "btts": 0.48665457615104013,
+        "over25": 0.5143968399868316,
+        "btts": 0.536761423635165,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.12102620020207101
+            "probability": 0.12281401413305842
           },
           {
             "score": "0-1",
-            "probability": 0.1206692958831124
-          },
-          {
-            "score": "0-2",
-            "probability": 0.10963397461078121
+            "probability": 0.10161464610307809
           },
           {
             "score": "1-2",
-            "probability": 0.09643708194172004
+            "probability": 0.0967647333541061
+          },
+          {
+            "score": "0-2",
+            "probability": 0.09243968432845263
           },
           {
             "score": "0-0",
-            "probability": 0.08332575129798317
+            "probability": 0.07306587832538862
           }
         ]
       },
       "expectedGoals": {
-        "home": 0.8796277092396556,
-        "away": 1.7052122185998317
+        "home": 1.0467877952750888,
+        "away": 1.686098535574592
       }
     },
     "firstForecast": {
@@ -16702,7 +16726,7 @@
         "away": 1.612691470100746
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -16716,57 +16740,57 @@
     "kickoff": "2026-12-12T15:00:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T00:24:19.969Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.7419171218738411,
-        "2": 0.08337172099498329,
-        "X": 0.1747111571311757
+        "1": 0.727175842490366,
+        "2": 0.09166878313980117,
+        "X": 0.18115537436983292
       },
       "publishedProbabilities": {
-        "1": 0.7419171218738411,
-        "2": 0.08337172099498329,
-        "X": 0.1747111571311757
+        "1": 0.714605223465141,
+        "2": 0.09757180907727428,
+        "X": 0.18782296745758473
       },
       "xgCoverage": null,
       "injuryCoverage": false,
       "calibration": {
-        "temperature": 1,
+        "temperature": 1.0401,
         "scope": "global",
-        "sampleSize": 327,
+        "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-06T18:00:08.430Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.5731669479531725,
-        "btts": 0.441976455212556,
+        "over25": 0.5729021298823846,
+        "btts": 0.4566446873489272,
         "predictedScore": "2-0",
         "topScores": [
           {
             "score": "2-0",
-            "probability": 0.13642898460695882
+            "probability": 0.13228963548842515
           },
           {
             "score": "1-0",
-            "probability": 0.11206059775336716
+            "probability": 0.11012332473292584
           },
           {
             "score": "3-0",
-            "probability": 0.10560247036016127
+            "probability": 0.1007737902241895
           },
           {
             "score": "2-1",
-            "probability": 0.09026715193166497
+            "probability": 0.0922467709763443
           },
           {
             "score": "1-1",
-            "probability": 0.08318687841396155
+            "probability": 0.08638173409916171
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.322141530212081,
-        "away": 0.6616420417678659
+        "home": 2.2852989922934706,
+        "away": 0.6973091326146678
       }
     },
     "firstForecast": {
@@ -16823,7 +16847,7 @@
         "away": 0.6760928131230578
       }
     },
-    "revisionCount": 2,
+    "revisionCount": 3,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -17079,57 +17103,57 @@
     "kickoff": "2026-12-12T16:15:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.6392263832129236,
-        "2": 0.12944629877529848,
-        "X": 0.23132731801177792
+        "1": 0.6205714791698544,
+        "2": 0.14280211954634003,
+        "X": 0.23662640128380558
       },
       "publishedProbabilities": {
-        "1": 0.6282535722616861,
-        "2": 0.13530368014306687,
-        "X": 0.2364427475952471
+        "1": 0.6100279895595939,
+        "2": 0.14855670212079083,
+        "X": 0.24141530831961527
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.47218795243299205,
-        "btts": 0.43570942225228376,
+        "over25": 0.4784765919418088,
+        "btts": 0.45401769215405463,
         "predictedScore": "1-0",
         "topScores": [
           {
             "score": "1-0",
-            "probability": 0.13574061361023437
+            "probability": 0.13012839129338957
           },
           {
             "score": "2-0",
-            "probability": 0.13233190483325544
+            "probability": 0.12560622817072256
           },
           {
             "score": "1-1",
-            "probability": 0.10849891523737054
+            "probability": 0.11174825906414072
           },
           {
             "score": "2-1",
-            "probability": 0.09394212375637644
+            "probability": 0.09544608007901774
           },
           {
             "score": "0-0",
-            "probability": 0.0841878843920665
+            "probability": 0.08250390199309585
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.8528862191739428,
-        "away": 0.7098977670936425
+        "home": 1.8278102323890426,
+        "away": 0.7598833391389519
       }
     },
     "firstForecast": {
@@ -17186,7 +17210,7 @@
         "away": 0.8601310533657949
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -17200,57 +17224,57 @@
     "kickoff": "2026-12-12T17:00:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.3896693757693553,
-        "2": 0.3033476843130948,
-        "X": 0.3069829399175499
+        "1": 0.43469725092236705,
+        "2": 0.28278741433854887,
+        "X": 0.2825153347390841
       },
       "publishedProbabilities": {
-        "1": 0.3874305152890715,
-        "2": 0.3045307792826894,
-        "X": 0.308038705428239
+        "1": 0.43062377681519337,
+        "2": 0.28481984900213836,
+        "X": 0.2845563741826684
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.3825394835040186,
-        "btts": 0.45626637276154175,
+        "over25": 0.45999303161109245,
+        "btts": 0.5135716021930845,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.14232662824310677
+            "probability": 0.13459506329598464
           },
           {
             "score": "1-0",
-            "probability": 0.1206343277956527
+            "probability": 0.10586737574859181
           },
           {
             "score": "0-0",
-            "probability": 0.11796266014581712
-          },
-          {
-            "score": "0-1",
-            "probability": 0.10190751529829374
+            "probability": 0.0896795092137751
           },
           {
             "score": "2-1",
-            "probability": 0.07954215164621067
+            "probability": 0.08917951683896681
+          },
+          {
+            "score": "2-0",
+            "probability": 0.08129796026351918
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.195982836269678,
-        "away": 1.0236262647259968
+        "home": 1.4179135650444201,
+        "away": 1.0969465476120233
       }
     },
     "firstForecast": {
@@ -17307,7 +17331,7 @@
         "away": 1.163114636903205
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -17321,57 +17345,57 @@
     "kickoff": "2026-12-12T17:30:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.696092620229261,
-        "2": 0.14300162749669165,
-        "X": 0.16090575227404738
+        "1": 0.6909627616921604,
+        "2": 0.14659172230413053,
+        "X": 0.1624455160037091
       },
       "publishedProbabilities": {
-        "1": 0.6835530237582285,
-        "2": 0.14926064629552582,
-        "X": 0.1671863299462457
+        "1": 0.6785089350260607,
+        "2": 0.1528165943225072,
+        "X": 0.16867447065143207
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.7964323334710673,
-        "btts": 0.6997000005806843,
+        "over25": 0.796764586815134,
+        "btts": 0.7031030842113981,
         "predictedScore": "2-1",
         "topScores": [
           {
             "score": "2-1",
-            "probability": 0.08084878250056604
+            "probability": 0.08086161076285203
           },
           {
             "score": "3-1",
-            "probability": 0.07873203761017472
+            "probability": 0.07838945391204238
           },
           {
             "score": "2-0",
-            "probability": 0.06080414697417338
+            "probability": 0.06010161824872958
           },
           {
             "score": "1-1",
-            "probability": 0.05922267172169689
+            "probability": 0.059500368588480984
           },
           {
             "score": "3-0",
-            "probability": 0.05921220132649113
+            "probability": 0.05826415018574361
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.9214554075550914,
-        "away": 1.329659020377453
+        "home": 2.9082819340047568,
+        "away": 1.3454148676697448
       }
     },
     "firstForecast": {
@@ -17428,7 +17452,7 @@
         "away": 1.2410569002357261
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -17563,57 +17587,57 @@
     "kickoff": "2026-12-12T17:30:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.27171526313329736,
-        "2": 0.4925306488416604,
-        "X": 0.23575408802504239
+        "1": 0.2816926707824385,
+        "2": 0.47922337902539786,
+        "X": 0.23908395019216358
       },
       "publishedProbabilities": {
-        "1": 0.2744244603089892,
-        "2": 0.4861640138635038,
-        "X": 0.239411525827507
+        "1": 0.28402188823585295,
+        "2": 0.4733882214914789,
+        "X": 0.24258989027266806
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6413859469573169,
-        "btts": 0.6467215699961786,
+        "over25": 0.6338231504949727,
+        "btts": 0.6436859227546029,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.10451415190650112
+            "probability": 0.10659688414143972
           },
           {
             "score": "1-2",
-            "probability": 0.09361890353078552
+            "probability": 0.09307519639261982
           },
           {
             "score": "2-1",
-            "probability": 0.06774550321806759
+            "probability": 0.06963980850665655
           },
           {
             "score": "0-2",
-            "probability": 0.06749077336481549
+            "probability": 0.06657437990979055
           },
           {
             "score": "2-2",
-            "probability": 0.06493109103173846
+            "probability": 0.06506250749359781
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.3871363278760596,
-        "away": 1.9169122066369555
+        "home": 1.398063286788977,
+        "away": 1.868543549696257
       }
     },
     "firstForecast": {
@@ -17670,7 +17694,7 @@
         "away": 1.8914662191153813
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -17805,57 +17829,57 @@
     "kickoff": "2026-12-12T19:45:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.4084424116308075,
-        "2": 0.36042111503945207,
-        "X": 0.23113647332974038
+        "1": 0.41482058351192796,
+        "2": 0.35133035803287815,
+        "X": 0.2338490584551938
       },
       "publishedProbabilities": {
-        "1": 0.4056548027459607,
-        "2": 0.3596915970254305,
-        "X": 0.23465360022860882
+        "1": 0.41173976104557686,
+        "2": 0.3509616401221969,
+        "X": 0.23729859883222632
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6982815299882602,
-        "btts": 0.703120689365379,
+        "over25": 0.6847364676515285,
+        "btts": 0.6923276451551676,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.09437866955268205
+            "probability": 0.09747591346807577
           },
           {
             "score": "2-1",
-            "probability": 0.08213033129854949
+            "probability": 0.08394563021657069
           },
           {
             "score": "1-2",
-            "probability": 0.07689400690760548
+            "probability": 0.07686167934524944
           },
           {
             "score": "2-2",
-            "probability": 0.07159884126970278
+            "probability": 0.07082627917359174
           },
           {
             "score": "3-1",
-            "probability": 0.050983050483494594
+            "probability": 0.05156931856263956
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.8622736452200943,
-        "away": 1.7435420054361157
+        "home": 1.8429542465615998,
+        "away": 1.6874321865442563
       }
     },
     "firstForecast": {
@@ -17912,7 +17936,7 @@
         "away": 1.7997962158989311
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -17926,57 +17950,57 @@
     "kickoff": "2026-12-12T19:45:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.20135746365104162,
-        "2": 0.5439021088048602,
-        "X": 0.25474042754409826
+        "1": 0.22454204078812334,
+        "2": 0.5112978225793037,
+        "X": 0.26416013663257293
       },
       "publishedProbabilities": {
-        "1": 0.20604336169259,
-        "2": 0.5356406756264861,
-        "X": 0.2583159626809238
+        "1": 0.22856858884028255,
+        "2": 0.504213587750234,
+        "X": 0.2672178234094836
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.49802480410936917,
-        "btts": 0.5118899857269176,
+        "over25": 0.48732075600383923,
+        "btts": 0.5155041164013487,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.12153436354045981
+            "probability": 0.1260147158381346
           },
           {
             "score": "0-1",
-            "probability": 0.11104576298115762
+            "probability": 0.10962008664009587
           },
           {
             "score": "0-2",
-            "probability": 0.10183419969003926
+            "probability": 0.09569136007150172
           },
           {
             "score": "1-2",
-            "probability": 0.09720181661784646
+            "probability": 0.09561562997308674
           },
           {
             "score": "0-0",
-            "probability": 0.0774765705903479
+            "probability": 0.08083113322733888
           }
         ]
       },
       "expectedGoals": {
-        "home": 0.9545105368698066,
-        "away": 1.7115479235874103
+        "home": 0.9992086004592432,
+        "away": 1.6237583585494568
       }
     },
     "firstForecast": {
@@ -18033,7 +18057,7 @@
         "away": 2.07034526533115
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -18047,57 +18071,57 @@
     "kickoff": "2026-12-12T19:45:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.7122477176787877,
-        "2": 0.1006635705492251,
-        "X": 0.18708871177198722
+        "1": 0.7027130514527469,
+        "2": 0.10572669324992813,
+        "X": 0.19156025529732504
       },
       "publishedProbabilities": {
-        "1": 0.6998031607756027,
-        "2": 0.10665439339502539,
-        "X": 0.19354244582937194
+        "1": 0.6903873633398964,
+        "2": 0.11174129898859682,
+        "X": 0.19787133767150691
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.5749834472822725,
-        "btts": 0.4726813000555255,
+        "over25": 0.5705386035925175,
+        "btts": 0.47694079380139026,
         "predictedScore": "2-0",
         "topScores": [
           {
             "score": "2-0",
-            "probability": 0.12757792108130528
+            "probability": 0.12623489075169
           },
           {
             "score": "1-0",
-            "probability": 0.10732920575908518
-          },
-          {
-            "score": "3-0",
-            "probability": 0.09588063088796184
+            "probability": 0.10770786421271564
           },
           {
             "score": "2-1",
-            "probability": 0.09405322073883644
+            "probability": 0.0948535902547236
+          },
+          {
+            "score": "3-0",
+            "probability": 0.09344461193691282
           },
           {
             "score": "1-1",
-            "probability": 0.08927108815797458
+            "probability": 0.09140531215850163
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.2546369326756124,
-        "away": 0.7372217695795216
+        "home": 2.2207317972189506,
+        "away": 0.7514054924902268
       }
     },
     "firstForecast": {
@@ -18154,7 +18178,7 @@
         "away": 0.7062714108709106
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -18168,57 +18192,57 @@
     "kickoff": "2026-12-12T19:45:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.11730741081221795,
-        "2": 0.7052817938686189,
-        "X": 0.17741079531916318
+        "1": 0.11431541124554123,
+        "2": 0.7057034654487894,
+        "X": 0.1799811233056693
       },
       "publishedProbabilities": {
-        "1": 0.12347298087294936,
-        "2": 0.6927462240686005,
-        "X": 0.18378079505845007
+        "1": 0.12045229788633474,
+        "2": 0.6931942599526462,
+        "X": 0.18635344216101918
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6634458992694482,
-        "btts": 0.5627722095239194,
+        "over25": 0.6440474209531966,
+        "btts": 0.5439300162858569,
         "predictedScore": "0-2",
         "topScores": [
           {
             "score": "0-2",
-            "probability": 0.1008583549158265
+            "probability": 0.10648515522479973
           },
           {
             "score": "1-2",
-            "probability": 0.09456566272452106
+            "probability": 0.09514005561080761
           },
           {
             "score": "0-3",
-            "probability": 0.08334139272699678
+            "probability": 0.08603641353751444
           },
           {
             "score": "1-1",
-            "probability": 0.08163513505247409
+            "probability": 0.08399679000545658
           },
           {
-            "score": "1-3",
-            "probability": 0.07814160802236446
+            "score": "0-1",
+            "probability": 0.08236758983704676
           }
         ]
       },
       "expectedGoals": {
-        "home": 0.9376086175849573,
-        "away": 2.478963476944011
+        "home": 0.8934583924863368,
+        "away": 2.423898806060352
       }
     },
     "firstForecast": {
@@ -18275,7 +18299,7 @@
         "away": 2.4832426752881065
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -18289,57 +18313,57 @@
     "kickoff": "2026-12-12T19:45:00.000Z",
     "firstRecordedAt": "2026-12-04T22:37:03.504Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.5508455690937405,
-        "2": 0.1911027780623755,
-        "X": 0.25805165284388404
+        "1": 0.539237723898081,
+        "2": 0.19710157182702925,
+        "X": 0.2636607042748897
       },
       "publishedProbabilities": {
-        "1": 0.5423754115788069,
-        "2": 0.19600304719592992,
-        "X": 0.2616215412252632
+        "1": 0.5311783448334353,
+        "2": 0.20183744986424257,
+        "X": 0.26698420530232203
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.47357473982514703,
-        "btts": 0.4878207012879615,
+        "over25": 0.4606175880595321,
+        "btts": 0.48176534258862314,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.1226711292352344
+            "probability": 0.1250303813665547
           },
           {
             "score": "1-0",
-            "probability": 0.12047982634300379
+            "probability": 0.12309740836291545
           },
           {
             "score": "2-0",
-            "probability": 0.10769455724223076
+            "probability": 0.10680652699701436
           },
           {
             "score": "2-1",
-            "probability": 0.09607981940066364
+            "probability": 0.09506946294570094
           },
           {
             "score": "0-0",
-            "probability": 0.0846936448184614
+            "probability": 0.08885647082478539
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.6761141337758496,
-        "away": 0.8921511157203349
+        "home": 1.6271937146807904,
+        "away": 0.890109112417432
       }
     },
     "firstForecast": {
@@ -18396,7 +18420,7 @@
         "away": 0.8769431696676221
       }
     },
-    "revisionCount": 6,
+    "revisionCount": 7,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -18531,57 +18555,57 @@
     "kickoff": "2026-12-13T11:30:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.3164285757949335,
-        "2": 0.46346171070309233,
-        "X": 0.22010971350197425
+        "1": 0.3053070719820596,
+        "2": 0.47170458052715986,
+        "X": 0.2229883474907805
       },
       "publishedProbabilities": {
-        "1": 0.3175932612044796,
-        "2": 0.4583735782888673,
-        "X": 0.2240331605066532
+        "1": 0.3068807518771961,
+        "2": 0.46624989813841894,
+        "X": 0.22686934998438488
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.7340704675540717,
-        "btts": 0.7259017166084872,
+        "over25": 0.7165565570884743,
+        "btts": 0.7107313116359752,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.08483237325055243
+            "probability": 0.08890085495341984
           },
           {
             "score": "1-2",
-            "probability": 0.08311291434249543
+            "probability": 0.08580566902138434
           },
           {
             "score": "2-2",
-            "probability": 0.07155300858209766
+            "probability": 0.07063074384575072
           },
           {
             "score": "2-1",
-            "probability": 0.06825543320188532
+            "probability": 0.06839115812887661
           },
           {
             "score": "1-3",
-            "probability": 0.05808552564249647
+            "probability": 0.059077015167586386
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.7218264850451233,
-        "away": 2.096624553548984
+        "home": 1.6462955105716437,
+        "away": 2.0654934286287068
       }
     },
     "firstForecast": {
@@ -18638,7 +18662,7 @@
         "away": 1.9994926441829866
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -18773,57 +18797,57 @@
     "kickoff": "2026-12-13T14:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.2505364967307745,
-        "2": 0.41299793379141564,
-        "X": 0.33646556947781
+        "1": 0.25801075047247607,
+        "2": 0.41989238094855963,
+        "X": 0.32209686857896425
       },
       "publishedProbabilities": {
-        "1": 0.2534989550639566,
-        "2": 0.409905620504482,
-        "X": 0.33659542443156143
+        "1": 0.26076269390114154,
+        "2": 0.41647743503966544,
+        "X": 0.322759871059193
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.28275808777119676,
-        "btts": 0.3642494813161658,
-        "predictedScore": "0-0",
+        "over25": 0.32255812280524365,
+        "btts": 0.3992746377142954,
+        "predictedScore": "0-1",
         "topScores": [
           {
-            "score": "0-0",
-            "probability": 0.16642940064218628
+            "score": "0-1",
+            "probability": 0.14734208334630652
           },
           {
-            "score": "0-1",
-            "probability": 0.16002642490834376
+            "score": "0-0",
+            "probability": 0.14496324622635876
           },
           {
             "score": "1-1",
-            "probability": 0.1401178096776713
+            "probability": 0.1413116981569411
           },
           {
             "score": "1-0",
-            "probability": 0.11255096067190933
+            "probability": 0.10522183230972795
           },
           {
             "score": "0-2",
-            "probability": 0.09101412447294446
+            "probability": 0.0903318548778251
           }
         ]
       },
       "expectedGoals": {
-        "home": 0.7739753760665287,
-        "away": 1.075861516460263
+        "home": 0.8434110005010441,
+        "away": 1.1537609804399753
       }
     },
     "firstForecast": {
@@ -18880,7 +18904,7 @@
         "away": 1.1627043197581062
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -18894,57 +18918,57 @@
     "kickoff": "2026-12-13T14:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.7223413290761588,
-        "2": 0.08119184461832489,
-        "X": 0.19646682630551637
+        "1": 0.7460704234251766,
+        "2": 0.08036396116599695,
+        "X": 0.17356561540882642
       },
       "publishedProbabilities": {
-        "1": 0.7100907239982132,
-        "2": 0.08683211619618293,
-        "X": 0.20307715980560387
+        "1": 0.7334212130636423,
+        "2": 0.0860883497825377,
+        "X": 0.18049043715381996
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.47937080371696217,
-        "btts": 0.3714680873316124,
+        "over25": 0.5676636296847973,
+        "btts": 0.43218911676263716,
         "predictedScore": "2-0",
         "topScores": [
           {
             "score": "2-0",
-            "probability": 0.15694598816253172
+            "probability": 0.13930681990839244
           },
           {
             "score": "1-0",
-            "probability": 0.14751369341368922
+            "probability": 0.11479350271798054
           },
           {
             "score": "3-0",
-            "probability": 0.10707823337040939
-          },
-          {
-            "score": "1-1",
-            "probability": 0.08934274033934139
+            "probability": 0.10764365853388558
           },
           {
             "score": "2-1",
-            "probability": 0.0854511140407923
+            "probability": 0.08934042761948421
+          },
+          {
+            "score": "1-1",
+            "probability": 0.08247540822852407
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.0467850365092524,
-        "away": 0.5444619199332446
+        "home": 2.3181275390107587,
+        "away": 0.6413212768637895
       }
     },
     "firstForecast": {
@@ -19001,7 +19025,7 @@
         "away": 0.6072116199205215
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -19015,57 +19039,57 @@
     "kickoff": "2026-12-13T14:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.5168313322583559,
-        "2": 0.22090536558382678,
-        "X": 0.26226330215781746
+        "1": 0.5297657489403361,
+        "2": 0.2204423661996232,
+        "X": 0.24979188486004072
       },
       "publishedProbabilities": {
-        "1": 0.5095404744843541,
-        "2": 0.22504430887644053,
-        "X": 0.26541521663920536
+        "1": 0.5219750414199691,
+        "2": 0.22466832701467795,
+        "X": 0.25335663156535304
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.49088640704640174,
-        "btts": 0.5165207539894796,
+        "over25": 0.5382555310954816,
+        "btts": 0.5514292338131938,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.125124003363473
-          },
-          {
-            "score": "1-0",
-            "probability": 0.10931195663673242
-          },
-          {
-            "score": "2-0",
-            "probability": 0.09646740987733102
+            "probability": 0.11863848551420542
           },
           {
             "score": "2-1",
-            "probability": 0.09600820083790543
+            "probability": 0.09789444029211852
+          },
+          {
+            "score": "1-0",
+            "probability": 0.09618522350982946
+          },
+          {
+            "score": "2-0",
+            "probability": 0.09177546262178395
           },
           {
             "score": "0-0",
-            "probability": 0.0797419480016917
+            "probability": 0.06662734718217811
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.64203145895423,
-        "away": 0.9952397494655497
+        "home": 1.7658190874330528,
+        "away": 1.0666733514114934
       }
     },
     "firstForecast": {
@@ -19122,7 +19146,7 @@
         "away": 1.019500645698511
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -19136,57 +19160,57 @@
     "kickoff": "2026-12-13T14:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.28393511255864096,
-        "2": 0.3488016653400601,
-        "X": 0.36726322210129897
+        "1": 0.26666062556827774,
+        "2": 0.36810680592536305,
+        "X": 0.3652325685063593
       },
       "publishedProbabilities": {
-        "1": 0.2857587401163194,
-        "2": 0.3482681885138331,
-        "X": 0.3659730713698475
+        "1": 0.2690687136557117,
+        "2": 0.36684281859292717,
+        "X": 0.3640884677513612
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.22305632212362866,
-        "btts": 0.3169643691715933,
+        "over25": 0.22435825537943996,
+        "btts": 0.31604850010167673,
         "predictedScore": "0-0",
         "topScores": [
           {
             "score": "0-0",
-            "probability": 0.20601543651923868
+            "probability": 0.20497771881204888
           },
           {
             "score": "0-1",
-            "probability": 0.16218748929964014
-          },
-          {
-            "score": "1-0",
-            "probability": 0.13971686670481565
+            "probability": 0.16822015236845073
           },
           {
             "score": "1-1",
-            "probability": 0.1383980844110829
+            "probability": 0.13756712672816732
+          },
+          {
+            "score": "1-0",
+            "probability": 0.1331761187843041
           },
           {
             "score": "0-2",
-            "probability": 0.0744401737381786
+            "probability": 0.08012859253887321
           }
         ]
       },
       "expectedGoals": {
-        "home": 0.7553306386617495,
-        "away": 0.8694170920902532
+        "home": 0.7254683545113917,
+        "away": 0.9042845152082225
       }
     },
     "firstForecast": {
@@ -19243,7 +19267,7 @@
         "away": 0.9272687196554124
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -19257,57 +19281,57 @@
     "kickoff": "2026-12-13T14:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.8785537023819561,
-        "2": 0.04188970290577059,
-        "X": 0.07955659471227337
+        "1": 0.8720536267800665,
+        "2": 0.043909791196695906,
+        "X": 0.08403658202323759
       },
       "publishedProbabilities": {
-        "1": 0.8673359598065083,
-        "2": 0.04650306943965419,
-        "X": 0.08616097075383744
+        "1": 0.8606116508765147,
+        "2": 0.0486259134143588,
+        "X": 0.09076243570912652
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.8596625993309044,
-        "btts": 0.5901097528858967,
+        "over25": 0.8464130075346717,
+        "btts": 0.5809755781651538,
         "predictedScore": "3-0",
         "topScores": [
           {
             "score": "3-0",
-            "probability": 0.07989334183799959
+            "probability": 0.08360877895914931
           },
           {
             "score": "4-0",
-            "probability": 0.07803005034167826
+            "probability": 0.07922723753232334
           },
           {
             "score": "3-1",
-            "probability": 0.07323783142992504
+            "probability": 0.07498680200696199
           },
           {
             "score": "4-1",
-            "probability": 0.07152976132830002
+            "probability": 0.07105709769182984
           },
           {
             "score": "2-0",
-            "probability": 0.06135084536752625
+            "probability": 0.06617447613443465
           }
         ]
       },
       "expectedGoals": {
-        "home": 3.9067110498344384,
-        "away": 0.9166950554957384
+        "home": 3.7903788821522317,
+        "away": 0.8968771334837943
       }
     },
     "firstForecast": {
@@ -19364,7 +19388,7 @@
         "away": 0.8235508191463133
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -19378,57 +19402,57 @@
     "kickoff": "2026-12-13T14:30:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.38937821455143246,
-        "2": 0.3627574556514061,
-        "X": 0.2478643297971613
+        "1": 0.38940046005793777,
+        "2": 0.3628546588704853,
+        "X": 0.24774488107157697
       },
       "publishedProbabilities": {
-        "1": 0.3873077435086115,
-        "2": 0.36181504123018465,
-        "X": 0.25087721526120377
+        "1": 0.38732969701444975,
+        "2": 0.36190888841930824,
+        "X": 0.2507614145662419
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6240773198096639,
-        "btts": 0.6470970541861141,
+        "over25": 0.6246145272173311,
+        "btts": 0.6475059456191835,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.11081140212848066
+            "probability": 0.11070279710792184
           },
           {
             "score": "2-1",
-            "probability": 0.08496306079054677
+            "probability": 0.0849429171308627
           },
           {
             "score": "1-2",
-            "probability": 0.08172753192851412
+            "probability": 0.08171848958724294
           },
           {
             "score": "2-2",
-            "probability": 0.067049857769459
+            "probability": 0.0670923008753113
           },
           {
             "score": "1-0",
-            "probability": 0.05836563057975934
+            "probability": 0.05825142782305334
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.6408144522975818,
-        "away": 1.5783296210279458
+        "home": 1.6420347760755742,
+        "away": 1.579703244049158
       }
     },
     "firstForecast": {
@@ -19485,7 +19509,7 @@
         "away": 1.5978831855543887
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -19499,57 +19523,57 @@
     "kickoff": "2026-12-13T15:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-06T00:16:45.377Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.11217142433113157,
-        "2": 0.6886252157752097,
-        "X": 0.19920335989365867
+        "1": 0.10022907141347533,
+        "2": 0.7145022014328287,
+        "X": 0.18526872715369586
       },
       "publishedProbabilities": {
-        "1": 0.11217142433113157,
-        "2": 0.6886252157752097,
-        "X": 0.19920335989365867
+        "1": 0.10622487711711426,
+        "2": 0.7020194941957515,
+        "X": 0.19175562868713428
       },
       "xgCoverage": null,
       "injuryCoverage": false,
       "calibration": {
-        "temperature": 1,
+        "temperature": 1.0401,
         "scope": "global",
-        "sampleSize": 309,
+        "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-05T18:11:49.970Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.5561297218046002,
-        "btts": 0.4753649231478536,
+        "over25": 0.5814265108250025,
+        "btts": 0.47676006417923833,
         "predictedScore": "0-2",
         "topScores": [
           {
             "score": "0-2",
-            "probability": 0.1262880670152988
+            "probability": 0.1263763111217389
           },
           {
             "score": "0-1",
-            "probability": 0.1111379682650747
-          },
-          {
-            "score": "1-2",
-            "probability": 0.09557747021268888
-          },
-          {
-            "score": "1-1",
-            "probability": 0.09503402802321335
+            "probability": 0.10524078544892883
           },
           {
             "score": "0-3",
-            "probability": 0.09060063228197349
+            "probability": 0.09590119371888928
+          },
+          {
+            "score": "1-2",
+            "probability": 0.09403848560991049
+          },
+          {
+            "score": "1-1",
+            "probability": 0.08839746413841516
           }
         ]
       },
       "expectedGoals": {
-        "home": 0.7568210716307062,
-        "away": 2.1522373670743873
+        "home": 0.7441148168925645,
+        "away": 2.276562582045314
       }
     },
     "firstForecast": {
@@ -19606,7 +19630,7 @@
         "away": 2.1522373670743873
       }
     },
-    "revisionCount": 1,
+    "revisionCount": 2,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -19741,57 +19765,57 @@
     "kickoff": "2026-12-13T16:15:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.42781286988740147,
-        "2": 0.3680260743101542,
-        "X": 0.20416105580244434
+        "1": 0.42801059058489316,
+        "2": 0.36711513442365673,
+        "X": 0.20487427499145006
       },
       "publishedProbabilities": {
-        "1": 0.4243969532844366,
-        "2": 0.36721251833688384,
-        "X": 0.20839052837867963
+        "1": 0.42457936094878557,
+        "2": 0.3663332690975604,
+        "X": 0.20908736995365407
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.8156788008137249,
-        "btts": 0.7947630211758773,
+        "over25": 0.8126290388714502,
+        "btts": 0.7922612594950529,
         "predictedScore": "2-2",
         "topScores": [
           {
             "score": "2-2",
-            "probability": 0.07166072970050252
+            "probability": 0.07181676020626046
           },
           {
             "score": "2-1",
-            "probability": 0.06753026191210543
+            "probability": 0.06812903071561356
           },
           {
             "score": "1-1",
-            "probability": 0.06325624930513853
+            "probability": 0.06414019586257194
           },
           {
             "score": "1-2",
-            "probability": 0.06273392375828667
+            "probability": 0.06318879932832717
           },
           {
             "score": "3-2",
-            "probability": 0.05457185813313813
+            "probability": 0.054415203341386845
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.284592622537394,
-        "away": 2.1223293874906974
+        "home": 2.273085134379676,
+        "away": 2.108257212877146
       }
     },
     "firstForecast": {
@@ -19848,7 +19872,7 @@
         "away": 2.0246755574150797
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -19862,57 +19886,57 @@
     "kickoff": "2026-12-13T16:30:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.2994498721926426,
-        "2": 0.47999336264728043,
-        "X": 0.220556765160077
+        "1": 0.2948491778023776,
+        "2": 0.4806486626415876,
+        "X": 0.2245021595560348
       },
       "publishedProbabilities": {
-        "1": 0.30126858791472805,
-        "2": 0.4742035624417592,
-        "X": 0.22452784964351286
+        "1": 0.2968078275998983,
+        "2": 0.47481118320159216,
+        "X": 0.22838098919850963
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.7240410653354125,
-        "btts": 0.7153177666139019,
+        "over25": 0.7045132184714736,
+        "btts": 0.6995942472628538,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.08687989336547441
+            "probability": 0.09147326495094497
           },
           {
             "score": "1-2",
-            "probability": 0.08555185264579951
+            "probability": 0.08775523517121142
           },
           {
             "score": "2-2",
-            "probability": 0.07055598796279768
+            "probability": 0.06969374263972977
           },
           {
             "score": "2-1",
-            "probability": 0.06696377989727191
+            "probability": 0.06789396244463744
           },
           {
             "score": "1-3",
-            "probability": 0.06009413342289521
+            "probability": 0.060054341162745904
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.6494321462543313,
-        "away": 2.1072880912946226
+        "home": 1.5883666086417874,
+        "away": 2.0530173856492744
       }
     },
     "firstForecast": {
@@ -19969,7 +19993,7 @@
         "away": 2.0669427161502703
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -19983,57 +20007,57 @@
     "kickoff": "2026-12-13T16:30:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.17342459441116725,
-        "2": 0.6113346650886817,
-        "X": 0.215240740500151
+        "1": 0.17312828765781257,
+        "2": 0.6119593346845523,
+        "X": 0.21491237765763518
       },
       "publishedProbabilities": {
-        "1": 0.17893038340895115,
-        "2": 0.6008373304386125,
-        "X": 0.2202322861524364
+        "1": 0.17864121783375492,
+        "2": 0.6014436562265252,
+        "X": 0.21991512593971987
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6165203391339309,
-        "btts": 0.5814193390159964,
+        "over25": 0.6174171676448756,
+        "btts": 0.5818711500907581,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.09974853153875776
+            "probability": 0.09955035908411838
           },
           {
             "score": "1-2",
-            "probability": 0.09904131416403233
+            "probability": 0.09901636087893308
           },
           {
             "score": "0-2",
-            "probability": 0.09360358115412186
+            "probability": 0.0935287459067219
           },
           {
             "score": "0-1",
-            "probability": 0.08157903970272437
+            "probability": 0.08136880757366265
           },
           {
             "score": "1-3",
-            "probability": 0.07014856581993258
+            "probability": 0.07025279532718566
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.0580932154823974,
-        "away": 2.1248273938616897
+        "home": 1.0586730306176038,
+        "away": 2.128520823333938
       }
     },
     "firstForecast": {
@@ -20090,7 +20114,7 @@
         "away": 2.124972910115299
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -20225,57 +20249,57 @@
     "kickoff": "2026-12-13T17:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.25630196455620685,
-        "2": 0.45002839734506156,
-        "X": 0.2936696380987317
+        "1": 0.2336206828068386,
+        "2": 0.4842656590155245,
+        "X": 0.282113658177637
       },
       "publishedProbabilities": {
-        "1": 0.259204835762268,
-        "2": 0.4453537335502433,
-        "X": 0.2954414306874887
+        "1": 0.23729014629875106,
+        "2": 0.4782411708621787,
+        "X": 0.28446868283907034
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.40741234074348714,
-        "btts": 0.46642574968869527,
+        "over25": 0.4311031177801095,
+        "btts": 0.4769835600061735,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.13747923342588758
+            "probability": 0.1330807254669345
           },
           {
             "score": "0-1",
-            "probability": 0.12504561926837782
+            "probability": 0.12362096696754862
           },
           {
             "score": "0-0",
-            "probability": 0.10795536892685732
+            "probability": 0.09914263617185413
           },
           {
             "score": "0-2",
-            "probability": 0.09077585316320681
+            "probability": 0.09681101471277812
           },
           {
             "score": "1-2",
-            "probability": 0.08701428980262603
+            "probability": 0.09099281232379475
           }
         ]
       },
       "expectedGoals": {
-        "home": 0.9585620709747799,
-        "away": 1.3544633290234507
+        "home": 0.939901441935662,
+        "away": 1.4632067693476951
       }
     },
     "firstForecast": {
@@ -20332,7 +20356,7 @@
         "away": 1.3850736545058915
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -20467,57 +20491,57 @@
     "kickoff": "2026-12-13T17:30:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T00:24:19.969Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.30049965490866737,
-        "2": 0.44039311161663053,
-        "X": 0.25910723347470216
+        "1": 0.30281130210395996,
+        "2": 0.43720076148436127,
+        "X": 0.2599879364116787
       },
       "publishedProbabilities": {
-        "1": 0.30049965490866737,
-        "2": 0.44039311161663053,
-        "X": 0.25910723347470216
+        "1": 0.3042150683717887,
+        "2": 0.4330518015687182,
+        "X": 0.26273313005949306
       },
       "xgCoverage": null,
       "injuryCoverage": false,
       "calibration": {
-        "temperature": 1,
+        "temperature": 1.0401,
         "scope": "global",
-        "sampleSize": 327,
+        "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-06T18:00:08.430Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.5595931400484367,
-        "btts": 0.5923497717464341,
+        "over25": 0.5569614173420601,
+        "btts": 0.5907830980462027,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.12142143523518269
+            "probability": 0.1219652491401612
           },
           {
             "score": "1-2",
-            "probability": 0.09191131191793221
+            "probability": 0.09162525893410232
           },
           {
             "score": "0-1",
-            "probability": 0.07906563414459991
+            "probability": 0.07936604506636616
           },
           {
             "score": "2-1",
-            "probability": 0.0739994571691039
+            "probability": 0.07437658198791362
           },
           {
             "score": "0-2",
-            "probability": 0.0704728799748483
+            "probability": 0.07021038146173451
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.3042082564347486,
-        "away": 1.619896908016309
+        "home": 1.3050101285098297,
+        "away": 1.6076550943920767
       }
     },
     "firstForecast": {
@@ -20574,7 +20598,7 @@
         "away": 1.7550612247701212
       }
     },
-    "revisionCount": 2,
+    "revisionCount": 3,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -20588,57 +20612,57 @@
     "kickoff": "2026-12-13T18:30:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.48045722558438697,
-        "2": 0.32281889161160643,
-        "X": 0.19672388280400657
+        "1": 0.4788227989273079,
+        "2": 0.32428689215268314,
+        "X": 0.19689030892000903
       },
       "publishedProbabilities": {
-        "1": 0.47481752263095006,
-        "2": 0.3239582628500186,
-        "X": 0.20122421451903125
+        "1": 0.4732517422246503,
+        "2": 0.3253657846618205,
+        "X": 0.20138247311352925
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.8334962050471094,
-        "btts": 0.8051340138007578,
+        "over25": 0.8333918354149266,
+        "btts": 0.8052414021137033,
         "predictedScore": "2-2",
         "topScores": [
           {
             "score": "2-2",
-            "probability": 0.06935572168269194
+            "probability": 0.06941424907992848
           },
           {
             "score": "2-1",
-            "probability": 0.0672206935073205
+            "probability": 0.06715092543271972
           },
           {
             "score": "3-2",
-            "probability": 0.05780801749515455
+            "probability": 0.05774461400733109
           },
           {
             "score": "1-1",
-            "probability": 0.05752938440121135
+            "probability": 0.057581326837705615
           },
           {
             "score": "3-1",
-            "probability": 0.05602847078840721
+            "probability": 0.055861790925412505
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.5005010153148257,
-        "away": 2.063522944021365
+        "home": 2.495652467874709,
+        "away": 2.0674100507959925
       }
     },
     "firstForecast": {
@@ -20695,7 +20719,7 @@
         "away": 2.0509722098302268
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "OpenLigaDB (ODbL)"
   },
@@ -20709,57 +20733,57 @@
     "kickoff": "2026-12-13T19:00:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.39219637019509374,
-        "2": 0.3628388523001974,
-        "X": 0.24496477750470896
+        "1": 0.3414319177257115,
+        "2": 0.40231156078648955,
+        "X": 0.2562565214877989
       },
       "publishedProbabilities": {
-        "1": 0.3900217760064533,
-        "2": 0.3619110147860148,
-        "X": 0.24806720920753178
+        "1": 0.34132475087708253,
+        "2": 0.3996491393278051,
+        "X": 0.2590261097951125
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6369536705179079,
-        "btts": 0.656828225654891,
+        "over25": 0.584536571664312,
+        "btts": 0.6161733917849218,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.10815459305851377
-          },
-          {
-            "score": "2-1",
-            "probability": 0.08469302933849625
+            "probability": 0.1182192766942438
           },
           {
             "score": "1-2",
-            "probability": 0.08117967223076429
+            "probability": 0.08766802009253545
+          },
+          {
+            "score": "2-1",
+            "probability": 0.07997624226332745
+          },
+          {
+            "score": "0-1",
+            "probability": 0.06858245927348278
           },
           {
             "score": "2-2",
-            "probability": 0.0680195525610699
-          },
-          {
-            "score": "1-0",
-            "probability": 0.05585263418370998
+            "probability": 0.06345965007066265
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.6757779550455698,
-        "away": 1.6062609424256924
+        "home": 1.4477263203544382,
+        "away": 1.586962534741686
       }
     },
     "firstForecast": {
@@ -20816,7 +20840,7 @@
         "away": 1.5954413406709174
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -20830,57 +20854,57 @@
     "kickoff": "2026-12-13T19:45:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.3937621297255912,
-        "2": 0.35719506050256894,
-        "X": 0.2490428097718399
+        "1": 0.3877597201377126,
+        "2": 0.36896345991390966,
+        "X": 0.24327681994837783
       },
       "publishedProbabilities": {
-        "1": 0.39149828229211014,
-        "2": 0.35647845966108965,
-        "X": 0.25202325804680026
+        "1": 0.3857846887805747,
+        "2": 0.36778805609321735,
+        "X": 0.2464272551262079
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6183275868393079,
-        "btts": 0.6425554390873907,
+        "over25": 0.6449307754210558,
+        "btts": 0.6630226560658136,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.11192948150387257
+            "probability": 0.10650114413215356
           },
           {
             "score": "2-1",
-            "probability": 0.08570052068863701
+            "probability": 0.08377104805027391
           },
           {
             "score": "1-2",
-            "probability": 0.0812281167363568
+            "probability": 0.0815441019309418
           },
           {
             "score": "2-2",
-            "probability": 0.06654709940317093
+            "probability": 0.06863031737648521
           },
           {
             "score": "1-0",
-            "probability": 0.06003486923553512
+            "probability": 0.05377874115409735
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.6385237545064293,
-        "away": 1.5530150544813288
+        "home": 1.6832687037158607,
+        "away": 1.638521159131202
       }
     },
     "firstForecast": {
@@ -20937,7 +20961,7 @@
         "away": 1.6215054929660695
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -20951,57 +20975,57 @@
     "kickoff": "2026-12-13T19:45:00.000Z",
     "firstRecordedAt": "2026-12-06T00:16:45.377Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.27324006890052405,
-        "2": 0.44333134130424917,
-        "X": 0.2834285897952269
+        "1": 0.29515490064397343,
+        "2": 0.4307513371457224,
+        "X": 0.2740937622103042
       },
       "publishedProbabilities": {
-        "1": 0.2756089594273856,
-        "2": 0.4389084553153335,
-        "X": 0.28548258525728093
+        "1": 0.29677203285385745,
+        "2": 0.42684474961709273,
+        "X": 0.27638321752904993
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.45199585410733234,
-        "btts": 0.5052809536888706,
+        "over25": 0.4972169527723917,
+        "btts": 0.54438903427407,
         "predictedScore": "1-1",
         "topScores": [
           {
             "score": "1-1",
-            "probability": 0.13482038615395872
+            "probability": 0.13069369163960787
           },
           {
             "score": "0-1",
-            "probability": 0.10972163734891828
-          },
-          {
-            "score": "0-0",
-            "probability": 0.09225496624602897
+            "probability": 0.09455487606977468
           },
           {
             "score": "1-2",
-            "probability": 0.0895086164958382
+            "probability": 0.09027249224360114
+          },
+          {
+            "score": "0-0",
+            "probability": 0.0783033698922753
           },
           {
             "score": "0-2",
-            "probability": 0.08421007799008495
+            "probability": 0.07620158756220446
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.0629204797361322,
-        "away": 1.4207676210210096
+        "home": 1.184653694647902,
+        "away": 1.4781366336641197
       }
     },
     "firstForecast": {
@@ -21058,7 +21082,7 @@
         "away": 1.5276561039138246
       }
     },
-    "revisionCount": 4,
+    "revisionCount": 5,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -21314,57 +21338,57 @@
     "kickoff": "2026-12-14T17:30:00.000Z",
     "firstRecordedAt": "2026-12-07T00:24:19.969Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.6219980783501482,
-        "2": 0.1636437535338031,
-        "X": 0.2143581681160487
+        "1": 0.6196688142811755,
+        "2": 0.16088777070795893,
+        "X": 0.21944341501086553
       },
       "publishedProbabilities": {
-        "1": 0.6112209987993968,
-        "2": 0.16930341222537273,
-        "X": 0.21947558897523048
+        "1": 0.6089833023732699,
+        "2": 0.16655106105877907,
+        "X": 0.22446563656795102
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6035799246001883,
-        "btts": 0.5642575283161718,
-        "predictedScore": "1-1",
+        "over25": 0.5776326615804956,
+        "btts": 0.5427699771950361,
+        "predictedScore": "2-0",
         "topScores": [
           {
+            "score": "2-0",
+            "probability": 0.10406148574723852
+          },
+          {
             "score": "1-1",
-            "probability": 0.10033690230724067
+            "probability": 0.10386393535046365
           },
           {
             "score": "2-1",
-            "probability": 0.0992466642234337
-          },
-          {
-            "score": "2-0",
-            "probability": 0.09872827892355877
+            "probability": 0.0994147091101261
           },
           {
             "score": "1-0",
-            "probability": 0.08671891524574304
+            "probability": 0.09481140122036649
           },
           {
-            "score": "3-1",
-            "probability": 0.07002670099295372
+            "score": "3-0",
+            "probability": 0.07105070854631278
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.11674724407773,
-        "away": 1.0052506263203098
+        "home": 2.0483286790338258,
+        "away": 0.9553458553494109
       }
     },
     "firstForecast": {
@@ -21421,7 +21445,7 @@
         "away": 0.9652783928394677
       }
     },
-    "revisionCount": 2,
+    "revisionCount": 3,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -21435,57 +21459,57 @@
     "kickoff": "2026-12-14T19:45:00.000Z",
     "firstRecordedAt": "2026-12-07T00:24:19.969Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.6892185963495334,
-        "2": 0.1281555047941688,
-        "X": 0.18262589885629782
+        "1": 0.6923001620918339,
+        "2": 0.12362460316452699,
+        "X": 0.18407523474363913
       },
       "publishedProbabilities": {
-        "1": 0.6769107231045745,
-        "2": 0.1343012251429502,
-        "X": 0.18878805175247523
+        "1": 0.6799688380856571,
+        "2": 0.12976129620763988,
+        "X": 0.19026986570670312
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.6673340122659992,
-        "btts": 0.5787175585088248,
+        "over25": 0.6498816656252905,
+        "btts": 0.560006718472958,
         "predictedScore": "2-0",
         "topScores": [
           {
             "score": "2-0",
-            "probability": 0.09649644257448636
+            "probability": 0.10195130377766348
           },
           {
             "score": "2-1",
-            "probability": 0.09527587375094748
+            "probability": 0.09582347085461825
           },
           {
             "score": "1-1",
-            "probability": 0.08323408386539681
+            "probability": 0.0851981605743767
           },
           {
             "score": "3-0",
-            "probability": 0.07879262296489731
+            "probability": 0.08179504237091949
           },
           {
-            "score": "3-1",
-            "probability": 0.07779598706257819
+            "score": "1-0",
+            "probability": 0.07914265637195174
           }
         ]
       },
       "expectedGoals": {
-        "home": 2.4496018981448975,
-        "away": 0.987351152115305
+        "home": 2.406885621079423,
+        "away": 0.9398945114384327
       }
     },
     "firstForecast": {
@@ -21542,7 +21566,7 @@
         "away": 0.95039650720045
       }
     },
-    "revisionCount": 2,
+    "revisionCount": 3,
     "result": null,
     "source": "ESPN (unofficial)"
   },
@@ -21556,57 +21580,57 @@
     "kickoff": "2026-12-14T20:00:00.000Z",
     "firstRecordedAt": "2026-12-07T00:24:19.969Z",
     "forecast": {
-      "recordedAt": "2026-12-07T13:51:16.563Z",
+      "recordedAt": "2026-12-08T04:29:26.678Z",
       "modelVersion": "elo-v2+calibration-v1",
       "rawProbabilities": {
-        "1": 0.4788761456771062,
-        "2": 0.21616825062887055,
-        "X": 0.3049556036940234
+        "1": 0.4520785668662159,
+        "2": 0.23064849524273062,
+        "X": 0.31727293789105343
       },
       "publishedProbabilities": {
-        "1": 0.473158624960356,
-        "2": 0.22023848862399217,
-        "X": 0.30660288641565175
+        "1": 0.4474149017690864,
+        "2": 0.23426913148525344,
+        "X": 0.31831596674566015
       },
-      "xgCoverage": null,
+      "xgCoverage": "ESPN source match xG",
       "injuryCoverage": false,
       "calibration": {
         "temperature": 1.0401,
         "scope": "global",
         "sampleSize": 333,
         "calibrationVersion": "tipster-learning-v1",
-        "updatedAt": "2026-12-07T00:24:19.969Z"
+        "updatedAt": "2026-12-07T13:51:16.563Z"
       },
       "markets": {
-        "over25": 0.3467652030159995,
-        "btts": 0.40474327970488577,
+        "over25": 0.3222125921203205,
+        "btts": 0.39086063515638836,
         "predictedScore": "1-0",
         "topScores": [
           {
             "score": "1-0",
-            "probability": 0.15268431825973805
-          },
-          {
-            "score": "1-1",
-            "probability": 0.13567068620727268
+            "probability": 0.15552889185403135
           },
           {
             "score": "0-0",
-            "probability": 0.13297674561382894
+            "probability": 0.14493341265848902
+          },
+          {
+            "score": "1-1",
+            "probability": 0.13820565101343518
           },
           {
             "score": "2-0",
-            "probability": 0.10516274847758568
+            "probability": 0.09965055568212741
           },
           {
             "score": "0-1",
-            "probability": 0.08852101251191476
+            "probability": 0.09761418730930821
           }
         ]
       },
       "expectedGoals": {
-        "home": 1.3018416389718597,
-        "away": 0.784817138461734
+        "home": 1.2110387524200006,
+        "away": 0.7848566518363925
       }
     },
     "firstForecast": {
@@ -21663,7 +21687,7 @@
         "away": 0.7848566518363925
       }
     },
-    "revisionCount": 2,
+    "revisionCount": 3,
     "result": null,
     "source": "ESPN (unofficial)"
   },
